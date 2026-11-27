@@ -1,7 +1,7 @@
 <div align="center">
 
-# 📒 My Khata Nepal
-### मेरो खाता नेपाल
+# 📒 My khataBahi
+### मेरो खाताबही
 
 **Free offline billing for small businesses in Nepal.**  
 **Your data stays on your computer.**
@@ -10,7 +10,7 @@
 
 <br>
 
-[![Download](https://img.shields.io/badge/⬇_Download_Latest_Version-2ea44f?style=for-the-badge)](https://github.com/jaiswalprakash/my-khata-nepal-releases/releases/latest)
+[![Download](https://img.shields.io/badge/⬇_Download_Latest_Version-2ea44f?style=for-the-badge)](https://jaiswalprakash.github.io/my-khata-nepal-releases/)
 
 </div>
 
@@ -22,9 +22,9 @@ Pick **one** file for your computer. Ignore the rest.
 
 | Your computer | Download this file |
 | :--- | :--- |
-| 🪟 Windows 10 / 11 | `My-Khata-Nepal-Setup-….exe` |
-| 🍎 Mac, Apple chip (M1, M2, M3…) | `My-Khata-Nepal-…-arm64.dmg` |
-| 🍎 Mac, Intel chip | `My-Khata-Nepal-…-x64.dmg` |
+| 🪟 Windows 10 / 11 | `My-khataBahi-Setup-….exe` |
+| 🍎 Mac, Apple chip (M1, M2, M3…) | `My-khataBahi-…-arm64.dmg` |
+| 🍎 Mac, Intel chip | `My-khataBahi-…-x64.dmg` |
 
 > 💡 **Not sure about your Mac?** Apple menu → **About This Mac** shows the chip.
 
@@ -56,7 +56,7 @@ Pick **one** file for your computer. Ignore the rest.
 
 ### 🍎 Mac
 
-1. Open the `.dmg` and drag **My Khata Nepal** into **Applications**.
+1. Open the `.dmg` and drag **My khataBahi** into **Applications**.
 2. In **Applications**, right-click the app → **Open**.
 3. If Mac blocks it: **Apple menu → System Settings → Privacy & Security** → scroll down → **Open Anyway** → enter your password.
 
@@ -71,7 +71,7 @@ Pick **one** file for your computer. Ignore the rest.
 2. Copy and paste this, then press **Enter**:
 
 ```bash
-xattr -cr "/Applications/My Khata Nepal.app"
+xattr -cr "/Applications/My khataBahi.app"
 ```
 
 3. Open the app again from **Applications**.

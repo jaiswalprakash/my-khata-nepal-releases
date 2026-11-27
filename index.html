@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Khata Nepal: Offline Khata and Billing App</title>
+<title>My khataBahi: Offline Khata and Billing App</title>
 <meta name="description" content="Customer khata, VAT bills, suppliers, expenses and staff salary in one offline app for Nepali shops. Your data stays on your computer. Windows and Mac.">
 <meta name="theme-color" content="#14245C">
-<meta property="og:title" content="My Khata Nepal: Offline Khata and Billing App">
+<meta property="og:title" content="My khataBahi: Offline Khata and Billing App">
 <meta property="og:description" content="Customer khata, VAT bills, suppliers, expenses and staff salary in one offline app. Your data stays on your computer.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2314245C'/><rect x='16' y='11' width='34' height='42' rx='3' fill='white'/><path d='M25 11v42M29 11v42' stroke='%23DE2A48' stroke-width='2'/></svg>">
@@ -133,7 +133,7 @@ summary{font-weight:700}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Does My Khata Nepal need the internet?","acceptedAnswer":{"@type":"Answer","text":"No. Khata, bills, reports and printing work offline. The internet is used only for app updates and the optional Google Drive backup."}},
+{"@type":"Question","name":"Does My khataBahi need the internet?","acceptedAnswer":{"@type":"Answer","text":"No. Khata, bills, reports and printing work offline. The internet is used only for app updates and the optional Google Drive backup."}},
 {"@type":"Question","name":"Which computers does it run on?","acceptedAnswer":{"@type":"Answer","text":"64-bit Windows 10 or later, and Macs with Apple Silicon or Intel chips."}},
 {"@type":"Question","name":"What is not included yet?","acceptedAnswer":{"@type":"Answer","text":"Sync between computers, mobile apps, stock management, Excel export and IRD CBMS integration."}}
 ]}
@@ -142,8 +142,8 @@ summary{font-weight:700}
 <body>
 <header class="bar">
   <div class="in">
-    <svg class="mark" viewBox="0 0 64 64" role="img" aria-label="My Khata Nepal logo"><rect width="64" height="64" rx="14" fill="#fff"/><rect x="15" y="10" width="36" height="44" rx="3" fill="#14245C"/><path d="M25 10v44M29 10v44" stroke="#DE2A48" stroke-width="2.4"/><path d="M35 22h10M35 30h10M35 38h7" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>
-    <div class="name">My Khata Nepal<small lang="ne">मेरो खाता नेपाल</small></div>
+    <svg class="mark" viewBox="0 0 64 64" role="img" aria-label="My khataBahi logo"><rect width="64" height="64" rx="14" fill="#fff"/><rect x="15" y="10" width="36" height="44" rx="3" fill="#14245C"/><path d="M25 10v44M29 10v44" stroke="#DE2A48" stroke-width="2.4"/><path d="M35 22h10M35 30h10M35 38h7" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>
+    <div class="name">My khataBahi<small lang="ne">मेरो खाताबही</small></div>
     <a class="bar-download" href="#downloads" aria-label="Choose a Windows or Mac download">Download</a>
   </div>
 </header>
@@ -263,7 +263,7 @@ summary{font-weight:700}
       <a class="btn" href="#downloads">Choose your download</a>
       <p class="cta-note">Windows installer and Mac downloads for Apple Silicon and Intel.</p>
     </div>
-    <p class="legal">© <span id="yr">2026</span> My Khata Nepal</p>
+    <p class="legal">© <span id="yr">2026</span> My khataBahi</p>
   </div>
 </section>
 <div class="dhaka" aria-hidden="true"></div>
@@ -305,9 +305,9 @@ summary{font-weight:700}
     }).then(function(release){
       var assets=release.assets||[];
       var files={
-        windows:assets.find(function(asset){return /^My-Khata-Nepal-Setup-.+\.exe$/.test(asset.name)}),
-        arm64:assets.find(function(asset){return /^My-Khata-Nepal-.+-arm64\.dmg$/.test(asset.name)}),
-        x64:assets.find(function(asset){return /^My-Khata-Nepal-.+-x64\.dmg$/.test(asset.name)})
+        windows:assets.find(function(asset){return /^(?:My-khataBahi|My-Khata-Nepal)-Setup-.+\.exe$/.test(asset.name)}),
+        arm64:assets.find(function(asset){return /^(?:My-khataBahi|My-Khata-Nepal)-.+-arm64\.dmg$/.test(asset.name)}),
+        x64:assets.find(function(asset){return /^(?:My-khataBahi|My-Khata-Nepal)-.+-x64\.dmg$/.test(asset.name)})
       };
       if(files.windows)document.getElementById("download-windows").href=files.windows.browser_download_url;
       if(files.arm64)document.getElementById("download-mac-arm64").href=files.arm64.browser_download_url;
