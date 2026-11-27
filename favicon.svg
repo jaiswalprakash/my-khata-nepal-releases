@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8102e"/><stop offset="1" stop-color="#7f0a1d"/></linearGradient>
+    <clipPath id="tile"><rect x="64" y="64" width="896" height="896" rx="200"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="64" y="64" width="896" height="896" fill="url(#g)"/>
+    <rect x="64" y="760" width="896" height="200" fill="#003893"/>
+  </g>
+  <text x="512" y="640" font-family="Kohinoor Devanagari, Devanagari MT, sans-serif" font-size="520" font-weight="700" fill="#ffffff" text-anchor="middle">ख</text>
+  <text x="512" y="895" font-family="Helvetica, Arial, sans-serif" font-size="96" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="8">KHATA</text>
+</svg>
