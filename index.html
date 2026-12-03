@@ -169,6 +169,30 @@ h1{font-size:clamp(30px,3.7vw,50px)}
 .final{position:relative;overflow:hidden;background:linear-gradient(135deg,#14245c,#263f88)}
 .final:before{content:"ख";position:absolute;right:4%;bottom:-120px;font:800 520px/1 Mukta,sans-serif;color:#ffffff08;pointer-events:none}
 .final>*{position:relative;z-index:1}
+/* plans, badges and premium request */
+.badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;padding:3px 10px;border-radius:999px;vertical-align:middle}
+.badge.free{background:#e8f7ef;color:#16845a}.badge.prem{background:#fff2d1;color:#9a6200}
+.section-head .nl{color:var(--red)}
+.plans{padding:105px 22px;background:var(--paper)}#premium{background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:900px;margin:auto}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 8px 28px #14245c0c}
+.plan h3{font-size:24px;margin:8px 0 4px;color:var(--navy)}.plan-sub{color:var(--muted);margin:0}
+.plan ul{list-style:none;padding:0;margin:14px 0 0}
+.plan li{padding:7px 0 7px 26px;position:relative;font-size:15px;border-bottom:1px solid #eef1f7}
+.plan li:before{content:"✓";position:absolute;left:0;color:#16845a;font-weight:900}
+.plan.p{border:2px solid var(--gold)}.plan.p li:before{color:#b97a00}.plan-cta{margin-top:20px}
+.note{text-align:center;color:var(--muted);font-size:14px;max-width:700px;margin:22px auto 0}
+.form{max-width:640px;margin:auto}
+.form label{display:block;font-size:13px;font-weight:700;margin:14px 0 5px;color:var(--navy)}
+.form input,.form select{width:100%;padding:13px 14px;border:1px solid #cfd6e6;border-radius:10px;font:500 15px "DM Sans",sans-serif;background:#fff}
+.form input:focus,.form select:focus{outline:none;border-color:var(--navy2);box-shadow:0 0 0 3px #203b8220}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.form small{display:block;color:var(--muted);margin-top:12px;font-size:13px}
+.button.red{background:var(--red);color:#fff}button.button{font-family:inherit;font-size:inherit}
+.plans .eyebrow{color:var(--red)}.plans .section-head h2{margin-bottom:10px}
+@media(max-width:850px){.two{grid-template-columns:1fr}.plans{padding:75px 18px}}
+@media(max-width:560px){.form .row{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -232,15 +256,26 @@ h1{font-size:clamp(30px,3.7vw,50px)}
  </div>
 </section>
 <section class="features" id="features">
- <div class="section-head reveal"><div class="eyebrow">Everything connected</div><h2>All the everyday records, in one place.</h2><p>Designed around the way small businesses in Nepal keep their accounts.</p></div>
+ <div class="section-head reveal"><div class="eyebrow">Everything connected</div><h2>All your everyday records, in one place.</h2><p>Built around the way small businesses in Nepal keep their accounts.</p></div>
  <div class="feature-grid">
-  <article class="feature reveal" data-tilt="9"><div class="feature-icon">ख</div><h3>Customer khata</h3><p>Individual customer accounts, running balances, search and printable statements.</p></article>
-  <article class="feature reveal" data-tilt="9"><div class="feature-icon">▤</div><h3>Estimates &amp; VAT bills</h3><p>Create estimates and tax invoices, track payment status, print or save as PDF.</p></article>
-  <article class="feature reveal" data-tilt="9"><div class="feature-icon">⇄</div><h3>Suppliers &amp; purchases</h3><p>Record purchases, payments and outstanding supplier balances.</p></article>
-  <article class="feature reveal" data-tilt="9"><div class="feature-icon">♙</div><h3>Staff &amp; salary</h3><p>Maintain employee records, daily attendance and monthly salary details.</p></article>
-  <article class="feature reveal" data-tilt="9"><div class="feature-icon">₹</div><h3>Expenses &amp; daily sales</h3><p>Record business expenses and keep walk-in sales separate from customer khata.</p></article>
-  <article class="feature reveal" data-tilt="9"><div class="feature-icon">▥</div><h3>Reports &amp; printing</h3><p>Review records by period, Nepali month, fiscal quarter or year.</p></article>
+  <article class="feature reveal" data-tilt="9"><div class="feature-icon">ख</div><h3>Customer khata <span class="badge free">Free</span></h3><p>One account per customer, with running balance, payments and printable statements by date.</p></article>
+  <article class="feature reveal" data-tilt="9"><div class="feature-icon">▤</div><h3>Bill records <span class="badge free">Free</span></h3><p>Record your paper bills, Tax Invoice or Non-VAT. VAT at 13% or 5% is worked out for you. See paid, part paid or unpaid.</p></article>
+  <article class="feature reveal" data-tilt="9"><div class="feature-icon">✎</div><h3>Quotations <span class="badge free">Free</span></h3><p>Make a professional price offer with your own header, saved items and valid-until date. Turn it into a bill record in one click.</p></article>
+  <article class="feature reveal" data-tilt="9"><div class="feature-icon">♙</div><h3>Staff attendance &amp; overtime <span class="badge free">Free</span></h3><p>Mark present, half day, absent or holiday. Add overtime at 1×, 1.5× or 2×.</p></article>
+  <article class="feature reveal" data-tilt="9"><div class="feature-icon">₹</div><h3>Salary &amp; payslips <span class="badge free">Free</span></h3><p>Salary changes, bonuses, deductions and advances. Print bilingual payslips for one or all staff.</p></article>
+  <article class="feature reveal" data-tilt="9"><div class="feature-icon">▦</div><h3>Dashboard &amp; backup <span class="badge free">Free</span></h3><p>Daily sales chart, one-click local backup, and optional encrypted Google Drive backup.</p></article>
+  <article class="feature reveal" data-tilt="9"><div class="feature-icon">⇄</div><h3>Suppliers &amp; purchases <span class="badge prem">Premium</span></h3><p>Record purchases and payments. See what you owe each supplier.</p></article>
+  <article class="feature reveal" data-tilt="9"><div class="feature-icon">✓</div><h3>Business expenses <span class="badge prem">Premium</span></h3><p>Rent, transport, supplies and more, sorted by category.</p></article>
+  <article class="feature reveal" data-tilt="9"><div class="feature-icon">▥</div><h3>Reports &amp; TDS <span class="badge prem">Premium</span></h3><p>Sales, spending and TDS reports by Nepali month or fiscal year. Print or save as PDF.</p></article>
  </div>
+</section>
+<section class="plans" id="plans">
+ <div class="section-head reveal"><div class="eyebrow">Simple plans</div><h2>Start free. Get Premium free for a year.</h2><p class="nl" lang="ne">निःशुल्क सुरु गर्नुहोस्। पहिलो वर्ष प्रिमियम निःशुल्क पाउनुहोस्।</p></div>
+ <div class="two">
+  <div class="card plan reveal" data-tilt="6"><span class="badge free">Free</span><h3>Free, always</h3><p class="plan-sub">Everything for daily khata and staff.</p><ul><li>Customers and khata</li><li>Bill records (VAT and Non-VAT)</li><li>Receive payments</li><li>Quotations and templates</li><li>Customer statements</li><li>Attendance, overtime, salary, payslips</li><li>Backup and multiple businesses</li></ul></div>
+  <div class="card plan p reveal" data-tilt="6"><span class="badge prem">Premium</span><h3>Premium, free for year one</h3><p class="plan-sub">Ask for it and get it for your first year.</p><ul><li>Suppliers and purchases</li><li>Business expenses</li><li>Sales, spending and TDS reports</li></ul><div class="plan-cta"><a class="button" href="#premium" data-track="premium_request">Request free Premium</a></div></div>
+ </div>
+ <p class="note">After the first year we will tell you the price before anything changes.</p>
 </section>
 <section class="trust" id="security">
  <div class="trust-inner">
@@ -259,13 +294,26 @@ h1{font-size:clamp(30px,3.7vw,50px)}
   <div class="reveal"><div class="eyebrow">Made for Nepal</div><h2>Familiar business. Local details.</h2><p>Work with Nepali dates, Nepali number grouping and English-first screens with Nepali beneath. Keep your records in a format that feels familiar.</p><div class="pills"><span>BS + AD dates</span><span>Nepali month</span><span>Indian number grouping</span><span>English + नेपाली</span><span>Multiple businesses</span></div></div>
  </div>
 </section>
+<section class="plans" id="premium">
+ <div class="section-head reveal"><div class="eyebrow">Free for 1 year</div><h2>Request your free Premium</h2><p class="nl" lang="ne">निःशुल्क प्रिमियम अनुरोध गर्नुहोस्</p><p>Tell us about your shop. We will contact you on WhatsApp and help you start.</p></div>
+ <form class="form card reveal" id="pform">
+  <div class="row"><div><label for="n">Your name</label><input id="n" required autocomplete="name"></div><div><label for="p">WhatsApp / phone</label><input id="p" required inputmode="tel" autocomplete="tel"></div></div>
+  <label for="b">Business name</label><input id="b" required autocomplete="organization">
+  <div class="row"><div><label for="t">Business type</label><select id="t"><option>Retail shop</option><option>Service (repair, salon, tailor)</option><option>Trading / wholesale</option><option>Manufacturing</option><option>Other</option></select></div><div><label for="c">City</label><input id="c" required></div></div>
+  <div class="acts"><button class="button red" type="submit">Request on WhatsApp</button><a class="button" id="mail" href="#" data-track="premium_request">Send by email</a></div>
+  <small>Free for 1 year. Your data stays on your computer. We only use these details to contact you about My khataBahi.</small>
+ </form>
+</section>
 <section class="faq" id="faq">
  <div class="faq-inner"><h2>Good to know.</h2>
-  <details><summary>Does My khataBahi need the internet?</summary><p>No. Khata, bills, reports and printing work offline. Internet is used for app updates and optional Google Drive backup.</p></details>
-  <details><summary>Which computers does it support?</summary><p>64-bit Windows 10 or later, and Macs with Apple Silicon or Intel processors.</p></details>
-  <details><summary>Where is my business data stored?</summary><p>Your data is stored on your own computer. Google Drive backup is optional. The local data file is not encrypted, so keep your computer protected and backups current.</p></details>
-  <details><summary>Can I use it for more than one business?</summary><p>Yes. You can switch between businesses, and each business keeps its own customers, bills and records.</p></details>
-  <details><summary>Does it support mobile apps, stock management or IRD CBMS integration?</summary><p>These are not included in the current version. The current tax invoice uses a basic IRD layout without online sync.</p></details>
+  <details><summary>What is free and what is Premium?</summary><p>Customers, bill records, quotations and staff payroll are free. Suppliers, business expenses and reports are Premium, and free for your first year.</p></details>
+  <details><summary>How do I get Premium free?</summary><p>Send the short request form above, or message us on WhatsApp. We will help you switch it on.</p></details>
+  <details><summary>What happens after one year?</summary><p>We will tell you the price before anything changes. You can export your records.</p></details>
+  <details><summary>Does it need the internet?</summary><p>No. Daily work, bill records, quotations, payroll and printing work offline. Internet is used for app updates and optional Google Drive backup.</p></details>
+  <details><summary>Does it make or print my bills?</summary><p>No. It records bills you already wrote on paper, and it prints quotations, statements and payslips. Keep using your bill book.</p></details>
+  <details><summary>Which computers does it support?</summary><p>Windows 10 or later, and Macs with Apple Silicon or Intel processors.</p></details>
+  <details><summary>Where is my data stored? Is it safe?</summary><p>On your own computer. The local data file is not encrypted, so protect your computer and back up often. Google Drive backup is optional and encrypted.</p></details>
+  <details><summary>What is not included yet?</summary><p>There is no mobile app, no stock management, no IRD CBMS connection and no cloud sync between computers. This is an early version (0.3.x). Tell us what you need on WhatsApp.</p></details>
  </div>
 </section>
 <div class="dhaka" aria-hidden="true"></div>
@@ -301,6 +349,15 @@ const flags=h.querySelectorAll(".pf");
 const kick=(f,ms=900)=>{f.classList.add("gust");clearTimeout(f._t);f._t=setTimeout(()=>f.classList.remove("gust"),ms)};
 flags.forEach(f=>f.addEventListener("mouseenter",()=>kick(f,950)));
 setInterval(()=>{if(document.hidden)return;flags.forEach((f,i)=>setTimeout(()=>kick(f,700),i*28))},5500);})();
+</script>
+<script>
+function track(n){try{if(window.gtag)gtag("event",n)}catch(e){}}
+document.addEventListener("click",function(e){var a=e.target.closest("[data-track]");if(a)track(a.dataset.track)});
+function premiumMsg(){var g=function(i){return document.getElementById(i).value.trim()};
+ return "Request free Premium (My khataBahi)\nName: "+g("n")+"\nPhone: "+g("p")+"\nBusiness: "+g("b")+"\nType: "+g("t")+"\nCity: "+g("c")}
+document.getElementById("pform").addEventListener("submit",function(e){e.preventDefault();track("premium_request");window.open("https://wa.me/9779808422743?text="+encodeURIComponent(premiumMsg()),"_blank","noopener")});
+document.getElementById("mail").addEventListener("click",function(e){var f=document.getElementById("pform");if(!f.reportValidity()){e.preventDefault();return}
+ this.href="mailto:mykhatanepal.app@gmail.com?subject="+encodeURIComponent("Request free Premium")+"&body="+encodeURIComponent(premiumMsg())});
 </script>
 </body>
 </html>
