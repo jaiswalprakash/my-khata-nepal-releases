@@ -6,6 +6,8 @@
 **Free offline billing for small businesses in Nepal.**  
 **Your data stays on your computer.**
 
+All current features are free to use while paid plans are on hold. No subscription or license is required.
+
 नेपालका साना व्यवसायका लागि निःशुल्क अफलाइन बिलिङ।
 
 <br>
@@ -111,3 +113,23 @@ Do **not** uninstall to update. Your data stays on your computer.
 Please send: your **app version**, **Windows/Mac version**, **Mac chip** (Apple or Intel), and a **screenshot** of the message.
 
 एपको संस्करण, कम्प्युटरको संस्करण र स्क्रिनको screenshot पठाउनुहोस्।
+
+---
+
+## Website maintenance
+
+The landing page and privacy policy are a dependency-free static site; there is no build step or server-side code. Publish the repository root with the static host so the relative asset links keep working.
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | Product landing page |
+| `privacy.html` | Public privacy policy |
+| `assets/css/site.css` | Shared page styles |
+| `assets/js/site.js` | Landing page interactions |
+
+For Google OAuth configuration, use these public URLs:
+
+- App home page: <https://jaiswalprakash.github.io/my-khata-nepal-releases/>
+- Privacy policy: <https://jaiswalprakash.github.io/my-khata-nepal-releases/privacy.html>
+
+Keep the policy accurate as the app or website changes, including its effective date.

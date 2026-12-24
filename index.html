@@ -10,191 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Mukta:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--navy:#14245c;--navy2:#203b82;--red:#de2a48;--gold:#ffb627;--ink:#17213b;--muted:#66718b;--paper:#f7f8fc;--line:#e4e8f1;--white:#fff;--radius:22px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;font-family:"DM Sans","Mukta",sans-serif;color:var(--ink);background:#fff;line-height:1.6}a{color:inherit}img{display:block;max-width:100%}
-.topbar{height:76px;position:sticky;top:0;z-index:20;background:rgba(20,36,92,.96);backdrop-filter:blur(12px);color:white;display:flex;align-items:center}
-.nav{width:min(1180px,calc(100% - 44px));margin:auto;display:flex;align-items:center;gap:14px}.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(145deg,#e63852,#9c1530);display:grid;place-items:center;font:800 27px Mukta;color:white;border-bottom:7px solid #17428b}.brand{font-weight:800;line-height:1.1}.brand small{display:block;color:#c3cde8;font:600 12px Mukta;margin-top:4px}.navlinks{margin-left:auto;display:flex;gap:25px;align-items:center;font-size:13px;color:#e2e7f5}.navlinks a{text-decoration:none}.navlinks a:hover{color:var(--gold)}.navcta,.button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:12px;background:var(--gold);color:var(--navy);font-weight:800;padding:12px 19px;cursor:pointer;transition:.2s}.navcta:hover,.button:hover{transform:translateY(-2px);filter:brightness(1.04)}
-.hero{min-height:calc(100vh - 76px);background:radial-gradient(circle at 82% 35%,#344c91 0,#1d3475 32%,#14245c 70%);color:#fff;display:grid;align-items:center;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #ffffff20;border-radius:50%;right:-120px;top:8%;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff05}.hero-inner{width:min(1180px,calc(100% - 44px));margin:auto;display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:center;padding:75px 0;position:relative;z-index:1}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(42px,5.8vw,76px);line-height:1.02;letter-spacing:-.055em;margin:20px 0}.hero p{font-size:18px;color:#d4dcf1;max-width:520px}.hero .nep{font:600 22px Mukta;color:#ffb8c4;margin:16px 0 10px}.hero-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:28px}.button.secondary{background:transparent;color:white;border:1px solid #ffffff55}.hero-note{font-size:12px!important;color:#aebcde!important;margin-top:18px}
-.visual-frame{position:relative;border:1px solid #ffffff35;background:#ffffff16;padding:8px;border-radius:18px;box-shadow:0 28px 80px #050e2b66;transform:rotate(1deg)}.visual-frame img{width:100%;height:auto;display:block;border-radius:12px;image-rendering:-webkit-optimize-contrast}.floating-note{position:absolute;left:-18px;bottom:-16px;background:white;color:var(--navy);padding:11px 15px;border-radius:12px;box-shadow:0 12px 35px #08133b55;font-size:13px;font-weight:700}.floating-note strong{display:block;color:var(--red);font-size:17px}
-.story-intro{text-align:center;padding:105px 22px 45px;background:var(--paper)}.story-intro h2{font-size:clamp(32px,4vw,52px);letter-spacing:-.04em;line-height:1.08;max-width:800px;margin:15px auto}.story-intro p{color:var(--muted);max-width:610px;margin:16px auto}
-.story{background:var(--paper);padding:30px 22px 110px}.story-wrap{width:min(1180px,100%);margin:auto;display:grid;grid-template-columns:.82fr 1.18fr;gap:65px;align-items:start}.story-copy{position:sticky;top:112px;padding:35px 0}.step-count{font-size:12px;letter-spacing:.15em;color:var(--red);font-weight:800}.story-copy h2{font-size:clamp(34px,4vw,53px);letter-spacing:-.045em;line-height:1.05;margin:18px 0}.story-copy p{font-size:17px;color:var(--muted)}.problem{display:inline-flex;background:#fff0f2;color:#b91c38;padding:8px 12px;border-radius:999px;font-size:12px;font-weight:800;margin:10px 0 18px}.solution{border-left:3px solid var(--gold);padding:10px 0 10px 16px;margin-top:24px;color:var(--navy);font-weight:700}.scenes{display:flex;flex-direction:column;gap:32px}.scene-card{min-height:520px;border-radius:26px;overflow:hidden;background:white;box-shadow:0 14px 45px #14245c12;display:flex;flex-direction:column;opacity:.55;transform:scale(.975);transition:opacity .5s,transform .5s}.scene-card.active{opacity:1;transform:scale(1)}.scene-image{height:315px;position:relative;background:#dfe5f2}.scene-image img{width:100%;height:100%;object-fit:cover}.scene-image:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#101b3c99)}.image-tag{position:absolute;z-index:1;left:22px;bottom:18px;color:white;font-size:11px;letter-spacing:.12em;font-weight:800;text-transform:uppercase}.scene-body{padding:25px 28px 28px}.scene-body h3{font-size:25px;letter-spacing:-.03em;margin-bottom:7px}.scene-body p{color:var(--muted);margin-bottom:0}.scene-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.scene-meta span{background:#f0f3fa;color:#34446d;padding:6px 10px;border-radius:8px;font-size:11px;font-weight:700}
-.product-break{background:var(--navy);color:white;padding:110px 22px;position:relative;overflow:hidden}.product-break:before{content:"";position:absolute;width:500px;height:500px;border:1px solid #ffffff20;border-radius:50%;left:-250px;top:0;box-shadow:0 0 0 60px #ffffff08,0 0 0 120px #ffffff05}.product-inner{width:min(1180px,100%);margin:auto;position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.product-inner h2{font-size:clamp(38px,5vw,62px);line-height:1.04;letter-spacing:-.05em}.product-inner p{color:#c4cde5;font-size:17px}.app-window{background:#f7f8fc;color:var(--ink);border-radius:18px;padding:12px;box-shadow:0 28px 75px #050d2a80;transform:rotate(-1deg)}.app-top{height:28px;display:flex;gap:5px;align-items:center;padding:0 7px}.dot{width:7px;height:7px;border-radius:50%;background:#d0d5e1}.app-screen{background:white;border:1px solid #e7eaf1;border-radius:10px;padding:18px;min-height:300px}.app-title{font-size:13px;font-weight:800;color:var(--navy);display:flex;justify-content:space-between}.app-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:18px 0}.stat{background:#f3f5fa;padding:12px;border-radius:9px}.stat small{font-size:9px;color:#78839a;display:block}.stat b{font-size:17px;color:var(--navy)}.ledger{width:100%;border-collapse:collapse;font-size:10px}.ledger th,.ledger td{text-align:left;padding:10px 7px;border-bottom:1px solid #edf0f5}.ledger th{color:#8490a8;font-weight:600}.paid{color:#16845a;font-weight:800}.due{color:var(--red);font-weight:800}
-.features{padding:105px 22px;background:white}.section-head{text-align:center;max-width:720px;margin:0 auto 48px}.section-head h2{font-size:clamp(34px,4vw,52px);letter-spacing:-.045em;line-height:1.06}.section-head p{color:var(--muted)}.feature-grid{width:min(1180px,100%);margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{border:1px solid var(--line);border-radius:18px;padding:25px;background:#fff;transition:.25s}.feature:hover{transform:translateY(-5px);box-shadow:0 18px 40px #14245c10}.feature-icon{width:43px;height:43px;border-radius:12px;background:#fff0f2;color:var(--red);display:grid;place-items:center;font-size:20px}.feature h3{font-size:19px;margin:16px 0 6px}.feature p{font-size:14px;color:var(--muted);margin:0}
-.trust{background:#f3f5fa;padding:100px 22px}.trust-inner{width:min(1180px,100%);margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.trust h2{font-size:clamp(36px,4vw,54px);line-height:1.05;letter-spacing:-.045em}.trust p{color:var(--muted)}.trust-list{display:grid;gap:14px}.trust-item{display:flex;gap:15px;padding:18px;background:white;border:1px solid var(--line);border-radius:15px}.check{width:30px;height:30px;flex:none;border-radius:50%;background:#e8f7ef;color:#16845a;display:grid;place-items:center;font-weight:900}.trust-item b{display:block}.trust-item small{color:var(--muted)}
-.local{padding:100px 22px;background:white}.local-inner{width:min(1180px,100%);margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.local-art{border-radius:24px;overflow:hidden;height:380px}.local-art img{width:100%;height:100%;object-fit:cover}.local h2{font-size:clamp(34px,4vw,50px);line-height:1.06;letter-spacing:-.045em}.local p{color:var(--muted)}.pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.pills span{background:#f0f3fa;padding:8px 12px;border-radius:8px;font-size:12px;font-weight:700;color:#33436d}
-.faq{padding:90px 22px;background:var(--paper)}.faq-inner{width:min(850px,100%);margin:auto}.faq h2{text-align:center;font-size:44px;letter-spacing:-.04em;margin-bottom:35px}.faq details{background:white;border:1px solid var(--line);border-radius:12px;padding:17px 20px;margin:10px 0}.faq summary{cursor:pointer;font-weight:700;list-style:none}.faq summary:after{content:"+";float:right;color:var(--red);font-size:20px}.faq details[open] summary:after{content:"−"}.faq details p{color:var(--muted);font-size:14px;margin:12px 0 0}
-.final{background:linear-gradient(135deg,#14245c,#263f88);color:white;text-align:center;padding:105px 22px}.final h2{font-size:clamp(38px,5vw,64px);line-height:1.04;letter-spacing:-.05em;max-width:800px;margin:15px auto}.final p{color:#c6d0eb;max-width:560px;margin:18px auto 27px}.final .button{font-size:16px;padding:15px 25px}.final .small{font-size:12px;margin-top:15px}.footer{background:#0e1a43;color:#aebbdc;padding:25px 22px;font-size:12px}.footer-inner{width:min(1180px,100%);margin:auto;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
-@media(max-width:850px){.navlinks{display:none}.navcta{margin-left:auto;white-space:nowrap;flex-shrink:0}.hero-inner,.story-wrap,.product-inner,.trust-inner,.local-inner{grid-template-columns:1fr;gap:35px}.hero-inner{padding:55px 0}.visual-frame{max-width:650px;margin:0 auto}.visual-frame img{height:auto;max-height:360px}.story-copy{position:relative;top:auto;padding:25px 0 0}.scene-card{min-height:0}.scene-image{height:260px}.product-break{padding:75px 22px}.feature-grid{grid-template-columns:repeat(2,1fr)}.local-art{height:300px}}
-@media(max-width:560px){.nav{width:calc(100% - 28px)}.navcta{padding:10px 12px;font-size:12px}.hero-inner{width:calc(100% - 36px)}h1{font-size:46px}.hero p{font-size:16px}.visual-frame img{height:auto;max-height:280px}.floating-note{left:10px;bottom:-12px}.story-intro{padding-top:75px}.story{padding:10px 16px 70px}.scene-image{height:220px}.scene-body{padding:21px}.scene-body h3{font-size:22px}.feature-grid{grid-template-columns:1fr}.features,.trust,.local{padding:75px 18px}.app-stats{grid-template-columns:1fr 1fr}.app-screen{min-height:0}.ledger{font-size:9px}.ledger th,.ledger td{padding:8px 4px}.faq h2{font-size:36px}.footer-inner{display:block}.footer-inner span{display:block;margin:5px 0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal,.scene-card{transition:none}.reveal{opacity:1;transform:none}}
-
-.dhaka{height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14'%3E%3Crect width='28' height='14' fill='%2314245C'/%3E%3Cpath d='M14 1l7 6-7 6-7-6z' fill='%23DE2A48'/%3E%3Cpath d='M14 4l3 3-3 3-3-3z' fill='%23FFB627'/%3E%3Cpath d='M0 0l7 7-7 7zM28 0l-7 7 7 7z' fill='%23fff'/%3E%3C/svg%3E") repeat-x}
-.flag{width:46px;height:58px;display:block;margin-bottom:14px;transform-origin:left center;animation:wave 3.2s ease-in-out infinite;filter:drop-shadow(4px 6px 5px #0006)}
-@keyframes wave{0%,100%{transform:perspective(300px) rotateY(-20deg) rotateZ(-2deg)}50%{transform:perspective(300px) rotateY(24deg) rotateZ(2deg)}}
-.hero:after{animation:ring 26s linear infinite}
-@keyframes ring{from{transform:perspective(900px) rotateX(62deg) rotateZ(0)}to{transform:perspective(900px) rotateX(62deg) rotateZ(360deg)}}
-[data-tilt]{transition:transform .15s ease-out}
-.floating-note{transform:translateZ(40px)}
-.visual-frame{transform-style:preserve-3d}
-.story-intro{padding:80px 22px 70px}
-.days{width:min(1180px,100%);margin:38px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:left}
-.day{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 10px 30px #14245c10;border-top:4px solid var(--red)}
-.day:nth-child(even){border-top-color:var(--gold)}
-.day .ico{display:block;font-size:30px;width:max-content;animation:bob 3s ease-in-out infinite}
-.day:nth-child(2n) .ico{animation-delay:-1s}.day:nth-child(3n) .ico{animation-delay:-2s}
-@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -6px}}
-.when{display:block;margin-top:10px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
-.day h3{font-size:20px;margin:6px 0 8px;letter-spacing:-.02em}
-.day p{margin:0;font-size:14px}
-.day .prob{color:var(--muted)}.day .sol{color:var(--navy);font-weight:700;margin-top:8px;border-left:3px solid var(--gold);padding-left:10px}
-.reveal{transform:perspective(900px) rotateX(18deg) translateY(34px)}
-.final .dl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:860px;margin:30px auto 0}
-.dl{display:flex;flex-direction:column;align-items:center;gap:4px;padding:18px 14px;border-radius:14px;border:2px solid #fff;background:#fff;color:var(--navy);text-decoration:none;box-shadow:0 12px 30px #050d2a55}
-.dl strong{font-size:18px}.dl small{font-size:13px;color:var(--muted)}
-.dl:nth-child(1){background:var(--red);border-color:var(--red);color:#fff}.dl:nth-child(1) small{color:#ffe4e8}
-.dl:nth-child(2){background:var(--gold);border-color:var(--gold)}.dl:nth-child(2) small{color:#4a3a10}
-.final .small a{color:#fff}
-@media(max-width:850px){.days{grid-template-columns:1fr 1fr}.final .dl-grid{grid-template-columns:1fr}}
-@media(max-width:560px){.days{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){.flag,.day .ico,.hero:after{animation:none}.reveal{transform:none}}
-
-.mark{width:46px;height:46px;flex:none;filter:drop-shadow(0 3px 6px #0005)}
-.name{border-left:3px solid var(--red);padding:2px 0 2px 11px;line-height:1.05;white-space:nowrap}
-.brand-name{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1.22rem;font-weight:800;letter-spacing:-.035em;color:#fff}
-.brand-nepali{display:block;margin-top:4px;font:600 .78rem Mukta,system-ui,sans-serif;letter-spacing:.02em;color:#b9c6e6}
-h1{font-size:clamp(34px,4.4vw,58px);line-height:1.06;letter-spacing:-.045em}
-h1 .hl{color:var(--gold);background:linear-gradient(transparent 88%,var(--red) 88% 94%,transparent 94%)}
-.hero .nep{font-size:24px;color:#ffb8c4}
-.hero .lead{font-size:19px;color:#d9e1f5;max-width:540px}
-.chips{list-style:none;padding:0;margin:20px 0 0;display:flex;gap:10px;flex-wrap:wrap}
-.chips li{padding:7px 14px;border-radius:999px;border:1px solid #ffffff40;background:#ffffff14;font-size:13px;font-weight:700;color:#fff}
-.chips li:before{content:"✓ ";color:var(--gold)}
-@media(max-width:560px){.mark{width:38px;height:38px}.brand-name{font-size:1.05rem}h1{font-size:34px}}
-
-.flag{width:62px;height:76px;animation:wave 3.4s ease-in-out infinite}
-.hero{min-height:calc(100vh - 90px)}
-.hero-inner{padding:70px 0 250px;z-index:2}
-.hero:after{z-index:0}
-.land{position:absolute;left:0;right:0;bottom:0;height:300px;z-index:1;pointer-events:none}
-.ly{position:absolute;left:-30px;right:-30px;bottom:0;width:calc(100% + 60px);height:100%;transition:transform .25s ease-out}
-.land-cap{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:clamp(18px,6vw,70px);color:#fff;font:700 20px Mukta,sans-serif;text-shadow:0 2px 6px #0007}
-.land-cap span{text-align:center;line-height:1.1}.land-cap small{display:block;font:600 11px "DM Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#e8f3df}
-.navlinks a{text-align:center;line-height:1.15}.navlinks small,.navcta small,.button small{display:block;font:600 11px Mukta,sans-serif;opacity:.85;margin-top:1px;letter-spacing:.02em}
-.navlinks small{color:#ffb8c4;opacity:1}
-.button{flex-direction:column;line-height:1.2}
-.nl2{color:#ffb8c4;letter-spacing:0;text-transform:none;font:600 14px Mukta,sans-serif}
-.nl{font:600 clamp(19px,2.2vw,26px) Mukta,sans-serif;color:var(--red);margin:6px auto 0;max-width:760px}
-.product-break .nl{color:#ffb8c4;margin:-4px 0 14px}.final .nl{color:#ffb8c4}
-.nl3{display:block;font:600 14px Mukta,sans-serif;color:var(--red);margin-top:2px;letter-spacing:0}
-.nl4{font:600 .9em Mukta,sans-serif;color:var(--red)}
-.dl em{font:600 14px Mukta,sans-serif;font-style:normal;opacity:.9}
-@media(max-width:850px){.hero-inner{padding:50px 0 230px}}
-@media(max-width:560px){.land{height:220px}.land-cap{font-size:17px}.hero-inner{padding:40px 0 200px}}
-@media(prefers-reduced-motion:reduce){.ly{transition:none}}
-
-.land{height:clamp(220px,22vw,380px)}
-.ly{left:-30px;right:-30px;width:calc(100% + 60px)}
-.hero-inner{padding-bottom:clamp(190px,19vw,330px)}
-@media(max-width:850px){.hero-inner{padding-bottom:230px}}
-@media(max-width:560px){.land{height:220px}.hero-inner{padding-bottom:200px}}
-
-/* fit hero + landscape in first screen */
-.hero{min-height:calc(100vh - 90px);min-height:calc(100svh - 90px);height:auto}
-.hero-inner{grid-template-columns:.92fr 1.18fr;gap:44px;padding:90px 0 clamp(160px,16vw,240px)}
-.land{height:clamp(190px,17vw,270px)}
-h1{font-size:clamp(30px,3.7vw,50px)}
-.hero p,.hero h1{text-shadow:0 2px 14px #14245cb0}
-.hero .lead{font-size:clamp(16px,1.3vw,19px)}
-.hero-actions{margin-top:20px}.hero-note{margin-top:12px}
-.chips{display:none}
-.visual-frame img{width:100%;height:auto}
-.pflags{position:absolute;top:0;left:50%;transform:translateX(-50%);width:max(100%,900px);height:auto;z-index:2;pointer-events:none}
-.pf{transform-box:fill-box;transform-origin:50% 0;animation:sway 2.8s ease-in-out infinite}
-@keyframes sway{0%,100%{transform:skewX(-7deg) rotate(-2deg)}50%{transform:skewX(7deg) rotate(2deg)}}
-.cloud{animation:drift 40s ease-in-out infinite alternate}.cloud.c2{animation-duration:55s}
-@keyframes drift{from{transform:translateX(-60px)}to{transform:translateX(120px)}}
-.bird{animation:fly 26s linear infinite}
-@keyframes fly{from{transform:translateX(-200px)}to{transform:translateX(700px)}}
-@media(max-width:850px){.hero{height:auto;min-height:0}.hero-inner{grid-template-columns:1fr;gap:32px;padding:76px 0 210px}.visual-frame{max-width:100%}.visual-frame img{height:auto;max-height:none}.land{height:210px}}
-@media(max-width:560px){.hero-inner{padding:64px 0 190px}.visual-frame img{height:auto;max-height:none}.land{height:190px}}
-@media(prefers-reduced-motion:reduce){.pf,.cloud,.bird{animation:none}}
-
-/* refinements: flags + mountains blend into sky */
-.pflags{filter:drop-shadow(0 3px 4px #0a143a66)}
-.pf{transform-box:fill-box;transform-origin:50% 0;animation:sway 3.2s cubic-bezier(.42,.08,.58,.92) infinite;pointer-events:auto;cursor:pointer;will-change:transform}
-.pf:hover,.pf.gust{animation:sway-gust .58s ease-in-out infinite}
-@keyframes sway{0%,100%{transform:perspective(200px) rotateX(4deg) rotate(-4deg) skewX(-2deg) scaleY(.99)}22%{transform:perspective(200px) rotateX(22deg) rotate(9deg) skewX(7deg) scaleY(.92)}45%{transform:perspective(200px) rotateX(-12deg) rotate(3deg) skewX(2deg) scaleY(.97)}72%{transform:perspective(200px) rotateX(14deg) rotate(-7deg) skewX(-5deg) scaleY(.94)}}
-@keyframes sway-gust{0%,100%{transform:perspective(180px) rotateX(8deg) rotate(-12deg) skewX(-8deg) scaleY(.95)}25%{transform:perspective(180px) rotateX(34deg) rotate(18deg) skewX(13deg) scaleY(.84)}50%{transform:perspective(180px) rotateX(-18deg) rotate(6deg) skewX(4deg) scaleY(.93)}75%{transform:perspective(180px) rotateX(26deg) rotate(-14deg) skewX(-10deg) scaleY(.88)}}
-.ly[data-d="5"]{-webkit-mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.35) 10%,#000 34%);mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.35) 10%,#000 34%);animation:hov 9s ease-in-out infinite}
-@keyframes hov{0%,100%{translate:0 0}50%{translate:0 -8px}}
-@media(prefers-reduced-motion:reduce){.ly[data-d="5"]{animation:none}}
-
-/* ===== lower sections: light & smooth ===== */
-.story-intro .eyebrow,.features .eyebrow,.local .eyebrow,.trust .eyebrow{color:var(--red)}
-.story-intro h2,.section-head h2,.trust h2,.local h2,.faq h2{color:var(--navy)}
-.story-intro{background:linear-gradient(#f7f8fc,#fff);padding-bottom:80px}
-.features{background:#fff}
-.trust{background:linear-gradient(#f3f6fc,#eaf0fb)}
-.local{background:#fff}
-.faq{background:#f7f8fc}
-/* story days */
-.day{border:1px solid var(--line);border-radius:20px;box-shadow:0 8px 28px #14245c0f;border-top:1px solid var(--line);transition:transform .25s,box-shadow .25s;position:relative;overflow:hidden}
-.day:hover{box-shadow:0 16px 40px #14245c1a}
-.day:after{content:attr(data-n);position:absolute;right:16px;top:8px;font:700 54px "DM Sans",sans-serif;color:#14245c08;pointer-events:none}
-.day .when{background:#fff0f2;color:var(--red);padding:3px 10px;border-radius:999px;display:inline-block;margin-top:12px}
-.day .sol{border-left:2px solid var(--gold)}
-/* product */
-.product-break{background:linear-gradient(135deg,#14245c,#233d86)}
-/* features */
-.feature{border:1px solid var(--line);border-radius:20px;box-shadow:0 8px 28px #14245c0c;padding:26px;transition:box-shadow .25s,transform .25s}
-.feature:hover{box-shadow:0 18px 44px #14245c18}
-.feature-icon{width:46px;height:46px;border-radius:14px;background:#fff0f2;color:var(--red);font:700 21px Mukta,sans-serif}
-.feature:nth-child(3n+2) .feature-icon{background:#eaf0ff;color:var(--navy2)}
-.feature:nth-child(3n) .feature-icon{background:#fff6dc;color:#b97a00}
-.feature h3{color:var(--navy)}
-/* data */
-.shield{width:92px;margin-top:20px;filter:drop-shadow(0 10px 16px #14245c30);animation:hov 6s ease-in-out infinite}
-.shield path:first-child{fill:#fff}
-.trust-item{border:1px solid #dfe6f5;border-radius:16px;box-shadow:0 6px 20px #14245c0a;transition:box-shadow .25s}
-.trust-item:hover{box-shadow:0 12px 30px #14245c14}
-/* local */
-.local-art{border-radius:24px;box-shadow:0 20px 50px #14245c22;height:380px}
-.pills span{background:#f0f3fa;border:0;padding:8px 13px;border-radius:999px;font-size:13px;color:#33436d}
-/* faq */
-.faq details{border:1px solid var(--line);border-radius:14px;box-shadow:none;transition:box-shadow .25s}
-.faq details[open]{box-shadow:0 10px 30px #14245c12}
-.faq h2{font-size:clamp(32px,4vw,44px)}
-/* final */
-.final{position:relative;overflow:hidden;background:linear-gradient(135deg,#14245c,#263f88)}
-.final:before{content:"ख";position:absolute;right:4%;bottom:-120px;font:800 520px/1 Mukta,sans-serif;color:#ffffff08;pointer-events:none}
-.final>*{position:relative;z-index:1}
-/* plans, badges and premium request */
-.badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;padding:3px 10px;border-radius:999px;vertical-align:middle}
-.badge.free{background:#e8f7ef;color:#16845a}.badge.prem{background:#fff2d1;color:#9a6200}
-.section-head .nl{color:var(--red)}
-.plans{padding:105px 22px;background:var(--paper)}#premium{background:#fff}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:900px;margin:auto}
-.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 8px 28px #14245c0c}
-.plan h3{font-size:24px;margin:8px 0 4px;color:var(--navy)}.plan-sub{color:var(--muted);margin:0}
-.plan ul{list-style:none;padding:0;margin:14px 0 0}
-.plan li{padding:7px 0 7px 26px;position:relative;font-size:15px;border-bottom:1px solid #eef1f7}
-.plan li:before{content:"✓";position:absolute;left:0;color:#16845a;font-weight:900}
-.plan.p{border:2px solid var(--gold)}.plan.p li:before{color:#b97a00}.plan-cta{margin-top:20px}
-.note{text-align:center;color:var(--muted);font-size:14px;max-width:700px;margin:22px auto 0}
-.form{max-width:640px;margin:auto}
-.form label{display:block;font-size:13px;font-weight:700;margin:14px 0 5px;color:var(--navy)}
-.form input,.form select{width:100%;padding:13px 14px;border:1px solid #cfd6e6;border-radius:10px;font:500 15px "DM Sans",sans-serif;background:#fff}
-.form input:focus,.form select:focus{outline:none;border-color:var(--navy2);box-shadow:0 0 0 3px #203b8220}
-.form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.form .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-.form small{display:block;color:var(--muted);margin-top:12px;font-size:13px}
-.button.red{background:var(--red);color:#fff}button.button{font-family:inherit;font-size:inherit}
-.plans .eyebrow{color:var(--red)}.plans .section-head h2{margin-bottom:10px}
-@media(max-width:850px){.two{grid-template-columns:1fr}.plans{padding:75px 18px}}
-@media(max-width:560px){.form .row{grid-template-columns:1fr}}
-</style>
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
 <header class="topbar">
@@ -265,18 +81,14 @@ h1{font-size:clamp(30px,3.7vw,50px)}
   <article class="feature reveal" data-tilt="9"><div class="feature-icon">♙</div><h3>Staff attendance &amp; overtime <span class="badge free">Free</span></h3><p>Mark present, half day, absent or holiday. Add overtime at 1×, 1.5× or 2×.</p></article>
   <article class="feature reveal" data-tilt="9"><div class="feature-icon">₹</div><h3>Salary &amp; payslips <span class="badge free">Free</span></h3><p>Salary changes, bonuses, deductions and advances. Print bilingual payslips for one or all staff.</p></article>
   <article class="feature reveal" data-tilt="9"><div class="feature-icon">▦</div><h3>Dashboard &amp; backup <span class="badge free">Free</span></h3><p>Daily sales chart, one-click local backup, and optional encrypted Google Drive backup.</p></article>
-  <article class="feature reveal" data-tilt="9"><div class="feature-icon">⇄</div><h3>Suppliers &amp; purchases <span class="badge prem">Premium</span></h3><p>Record purchases and payments. See what you owe each supplier.</p></article>
-  <article class="feature reveal" data-tilt="9"><div class="feature-icon">✓</div><h3>Business expenses <span class="badge prem">Premium</span></h3><p>Rent, transport, supplies and more, sorted by category.</p></article>
-  <article class="feature reveal" data-tilt="9"><div class="feature-icon">▥</div><h3>Reports &amp; TDS <span class="badge prem">Premium</span></h3><p>Sales, spending and TDS reports by Nepali month or fiscal year. Print or save as PDF.</p></article>
+  <article class="feature reveal" data-tilt="9"><div class="feature-icon">⇄</div><h3>Suppliers &amp; purchases <span class="badge free">Free</span></h3><p>Record purchases and payments. See what you owe each supplier.</p></article>
+  <article class="feature reveal" data-tilt="9"><div class="feature-icon">✓</div><h3>Business expenses <span class="badge free">Free</span></h3><p>Rent, transport, supplies and more, sorted by category.</p></article>
+  <article class="feature reveal" data-tilt="9"><div class="feature-icon">▥</div><h3>Reports &amp; TDS <span class="badge free">Free</span></h3><p>Sales, spending and TDS reports by Nepali month or fiscal year. Print or save as PDF.</p></article>
  </div>
 </section>
 <section class="plans" id="plans">
- <div class="section-head reveal"><div class="eyebrow">Simple plans</div><h2>Start free. Get Premium free for a year.</h2><p class="nl" lang="ne">निःशुल्क सुरु गर्नुहोस्। पहिलो वर्ष प्रिमियम निःशुल्क पाउनुहोस्।</p></div>
- <div class="two">
-  <div class="card plan reveal" data-tilt="6"><span class="badge free">Free</span><h3>Free, always</h3><p class="plan-sub">Everything for daily khata and staff.</p><ul><li>Customers and khata</li><li>Bill records (VAT and Non-VAT)</li><li>Receive payments</li><li>Quotations and templates</li><li>Customer statements</li><li>Attendance, overtime, salary, payslips</li><li>Backup and multiple businesses</li></ul></div>
-  <div class="card plan p reveal" data-tilt="6"><span class="badge prem">Premium</span><h3>Premium, free for year one</h3><p class="plan-sub">Ask for it and get it for your first year.</p><ul><li>Suppliers and purchases</li><li>Business expenses</li><li>Sales, spending and TDS reports</li></ul><div class="plan-cta"><a class="button" href="#premium" data-track="premium_request">Request free Premium</a></div></div>
- </div>
- <p class="note">After the first year we will tell you the price before anything changes.</p>
+ <div class="section-head reveal"><div class="eyebrow">One simple plan</div><h2>Every feature. Free to use.</h2><p>Paid plans are on hold. All features in My khataBahi are available at no cost, with no subscription, license, or renewal required.</p></div>
+ <div class="card plan free-plan reveal" data-tilt="6"><span class="badge free">Free</span><h3>Everything included</h3><p class="plan-sub">Use the complete app without activation or an expiry date.</p><ul><li>Customers, suppliers and purchases</li><li>Business expenses and reports</li><li>Customer khata and bill records</li><li>Quotations, staff and payroll</li><li>Local backups and optional encrypted Google Drive backups</li><li>Updates and multiple businesses</li></ul></div>
 </section>
 <section class="trust" id="security">
  <div class="trust-inner">
@@ -295,21 +107,11 @@ h1{font-size:clamp(30px,3.7vw,50px)}
   <div class="reveal"><div class="eyebrow">Made for Nepal</div><h2>Familiar business. Local details.</h2><p>Work with Nepali dates, Nepali number grouping and English-first screens with Nepali beneath. Keep your records in a format that feels familiar.</p><div class="pills"><span>BS + AD dates</span><span>Nepali month</span><span>Indian number grouping</span><span>English + नेपाली</span><span>Multiple businesses</span></div></div>
  </div>
 </section>
-<section class="plans" id="premium">
- <div class="section-head reveal"><div class="eyebrow">Free for 1 year</div><h2>Request your free Premium</h2><p class="nl" lang="ne">निःशुल्क प्रिमियम अनुरोध गर्नुहोस्</p><p>Tell us about your shop. We will contact you on WhatsApp and help you start.</p></div>
- <form class="form card reveal" id="pform">
-  <div class="row"><div><label for="n">Your name</label><input id="n" required autocomplete="name"></div><div><label for="p">WhatsApp / phone</label><input id="p" required inputmode="tel" autocomplete="tel"></div></div>
-  <label for="b">Business name</label><input id="b" required autocomplete="organization">
-  <div class="row"><div><label for="t">Business type</label><select id="t"><option>Retail shop</option><option>Service (repair, salon, tailor)</option><option>Trading / wholesale</option><option>Manufacturing</option><option>Other</option></select></div><div><label for="c">City</label><input id="c" required></div></div>
-  <div class="acts"><button class="button red" type="submit">Request on WhatsApp</button><a class="button" id="mail" href="#" data-track="premium_request">Send by email</a></div>
-  <small>Free for 1 year. Your data stays on your computer. We only use these details to contact you about My khataBahi.</small>
- </form>
-</section>
 <section class="faq" id="faq">
  <div class="faq-inner"><h2>Good to know.</h2>
-  <details><summary>What is free and what is Premium?</summary><p>Customers, bill records, quotations and staff payroll are free. Suppliers, business expenses and reports are Premium, and free for your first year.</p></details>
-  <details><summary>How do I get Premium free?</summary><p>Send the short request form above, or message us on WhatsApp. We will help you switch it on.</p></details>
-  <details><summary>What happens after one year?</summary><p>We will tell you the price before anything changes. You can export your records.</p></details>
+  <details><summary>Is everything free?</summary><p>Yes. All features, including suppliers, business expenses and reports, are available at no cost while paid plans are on hold.</p></details>
+  <details><summary>Do I need a license or subscription?</summary><p>No. Every feature is available as soon as you install the app.</p></details>
+  <details><summary>Where are my business records stored?</summary><p>Your records stay on your computer. Optional encrypted Google Drive backup is available if you choose to connect it.</p></details>
   <details><summary>Does it need the internet?</summary><p>No. Daily work, bill records, quotations, payroll and printing work offline. Internet is used for app updates and optional Google Drive backup.</p></details>
   <details><summary>Does it make or print my bills?</summary><p>No. It records bills you already wrote on paper, and it prints quotations, statements and payslips. Keep using your bill book.</p></details>
   <details><summary>Which computers does it support?</summary><p>Windows 10 or later, and Macs with Apple Silicon or Intel processors.</p></details>
@@ -327,38 +129,10 @@ h1{font-size:clamp(30px,3.7vw,50px)}
 </section>
 <div class="dhaka" aria-hidden="true"></div>
 </main>
-<footer class="footer"><div class="footer-inner"><span>© <span id="year"></span> My khataBahi · मेरो खाताबही</span><span>Offline khata and billing app for businesses in Nepal.</span><span><a href="https://github.com/jaiswalprakash/my-khata-nepal-releases/releases/latest" target="_blank" rel="noopener">Releases &amp; updates</a></span></div></footer>
-<script>
-document.getElementById("year").textContent=new Date().getFullYear();
-const revealObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");revealObserver.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll(".reveal").forEach(el=>revealObserver.observe(el));
-if(matchMedia("(hover:hover)").matches&&!matchMedia("(prefers-reduced-motion:reduce)").matches){
- document.querySelectorAll("[data-tilt]").forEach(el=>{const m=+el.dataset.tilt;
-  el.addEventListener("mousemove",e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform="perspective(900px) rotateY("+x*m+"deg) rotateX("+-y*m+"deg) translateZ(8px)"});
-  el.addEventListener("mouseleave",()=>{el.style.transform=""});});
-}
-fetch("https://api.github.com/repos/jaiswalprakash/my-khata-nepal-releases/releases/latest",{headers:{Accept:"application/vnd.github+json"}}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(rel=>{
- const a=rel.assets||[],f={windows:a.find(x=>/^(?:My-khataBahi|My-Khata-Nepal)-Setup-.+\.exe$/.test(x.name)),arm64:a.find(x=>/^(?:My-khataBahi|My-Khata-Nepal)-.+-arm64\.dmg$/.test(x.name)),x64:a.find(x=>/^(?:My-khataBahi|My-Khata-Nepal)-.+-x64\.dmg$/.test(x.name))};
- Object.keys(f).forEach(k=>{if(f[k])document.querySelectorAll("[data-dl="+k+"]").forEach(l=>l.href=f[k].browser_download_url)});
- document.getElementById("download-status").textContent=(f.windows&&f.arm64&&f.x64)?"Latest published release: "+rel.tag_name:"Some downloads are unavailable. Use the release page to see all files.";
-}).catch(()=>{document.getElementById("download-status").textContent="Direct downloads are temporarily unavailable. Use the release page."});
-</script>
-<script>
-(function(){const h=document.querySelector(".hero");if(!h||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
-h.addEventListener("mousemove",e=>{const x=(e.clientX/innerWidth-.5)*2;h.querySelectorAll(".ly").forEach(l=>{l.style.transform="translateX("+(-x*l.dataset.d)+"px)"})});
-const flags=h.querySelectorAll(".pf");
-const kick=(f,ms=900)=>{f.classList.add("gust");clearTimeout(f._t);f._t=setTimeout(()=>f.classList.remove("gust"),ms)};
-flags.forEach(f=>f.addEventListener("mouseenter",()=>kick(f,950)));
-setInterval(()=>{if(document.hidden)return;flags.forEach((f,i)=>setTimeout(()=>kick(f,700),i*28))},5500);})();
-</script>
-<script>
-function track(n){try{if(window.gtag)gtag("event",n)}catch(e){}}
-document.addEventListener("click",function(e){var a=e.target.closest("[data-track]");if(a)track(a.dataset.track)});
-function premiumMsg(){var g=function(i){return document.getElementById(i).value.trim()};
- return "Request free Premium (My khataBahi)\nName: "+g("n")+"\nPhone: "+g("p")+"\nBusiness: "+g("b")+"\nType: "+g("t")+"\nCity: "+g("c")}
-document.getElementById("pform").addEventListener("submit",function(e){e.preventDefault();track("premium_request");window.open("https://wa.me/9779808422743?text="+encodeURIComponent(premiumMsg()),"_blank","noopener")});
-document.getElementById("mail").addEventListener("click",function(e){var f=document.getElementById("pform");if(!f.reportValidity()){e.preventDefault();return}
- this.href="mailto:mykhatanepal.app@gmail.com?subject="+encodeURIComponent("Request free Premium")+"&body="+encodeURIComponent(premiumMsg())});
-</script>
+<footer class="footer"><div class="footer-inner"><span>© <span id="year"></span> My khataBahi · मेरो खाताबही</span><span>Offline khata and billing app for businesses in Nepal.</span><span><a href="privacy.html">Privacy policy</a> · <a href="https://github.com/jaiswalprakash/my-khata-nepal-releases/releases/latest" target="_blank" rel="noopener">Releases &amp; updates</a></span></div></footer>
+
+
+
+ <script src="assets/js/site.js"></script>
 </body>
 </html>
